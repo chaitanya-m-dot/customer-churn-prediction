@@ -1,5 +1,17 @@
 # Customer Churn Prediction
 
+## Live Demo
+
+Try the deployed application here:
+
+🚀 https://customer-churn-prediction99.streamlit.app/
+
+## GitHub Repository
+
+Explore the complete source code, notebooks, trained models, and reports:
+
+https://github.com/chaitanya-m-dot/customer-churn-prediction
+
 ## Project Overview
 
 Customer churn is a major challenge for subscription-based businesses. This project uses Machine Learning to predict whether a telecom customer is likely to leave the service.
